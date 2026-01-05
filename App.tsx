@@ -1,11 +1,11 @@
 
 import React, { useState } from 'react';
-import { ResumeData, TemplateConfig } from './types';
-import { INITIAL_RESUME_DATA, TEMPLATES } from './constants';
-import ResumeEditor from './components/ResumeEditor';
-import ResumePreview from './components/ResumePreview';
-import TemplateGallery from './components/TemplateGallery';
-import { universityTailoring } from './services/geminiService';
+import { ResumeData, TemplateConfig } from './types.ts';
+import { INITIAL_RESUME_DATA, TEMPLATES } from './constants.ts';
+import ResumeEditor from './components/ResumeEditor.tsx';
+import ResumePreview from './components/ResumePreview.tsx';
+import TemplateGallery from './components/TemplateGallery.tsx';
+import { universityTailoring } from './services/geminiService.ts';
 
 const App: React.FC = () => {
   const [data, setData] = useState<ResumeData>(INITIAL_RESUME_DATA);

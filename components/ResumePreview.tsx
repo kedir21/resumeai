@@ -1,6 +1,6 @@
 
 import React from 'react';
-import { ResumeData, TemplateConfig } from '../types';
+import { ResumeData, TemplateConfig } from '../types.ts';
 
 interface ResumePreviewProps {
   data: ResumeData;

@@ -1,7 +1,7 @@
 
 import React from 'react';
-import { TEMPLATES } from '../constants';
-import { TemplateConfig } from '../types';
+import { TEMPLATES } from '../constants.ts';
+import { TemplateConfig } from '../types.ts';
 
 interface TemplateGalleryProps {
   currentTemplate: TemplateConfig;

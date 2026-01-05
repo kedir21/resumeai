@@ -1,7 +1,7 @@
 
 import React, { useState } from 'react';
-import { ResumeData, Experience, Education, ATSAnalysis } from '../types';
-import { analyzeATS } from '../services/geminiService';
+import { ResumeData, Experience, Education, ATSAnalysis } from '../types.ts';
+import { analyzeATS } from '../services/geminiService.ts';
 
 interface ResumeEditorProps {
   data: ResumeData;

@@ -1,5 +1,5 @@
 
-import { ResumeData, TemplateConfig } from './types';
+import { ResumeData, TemplateConfig } from './types.ts';
 
 export const INITIAL_RESUME_DATA: ResumeData = {
   personalInfo: {
